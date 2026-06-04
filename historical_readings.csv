@@ -1,0 +1,7 @@
+vessel_id,timestamp,speed_knots,draft_m,heading_deg,fuel_rate_lph,flag_state
+vessel_rotterdam_001,2025-01-01T00:00:00Z,12.5,8.1,270,320,Netherlands
+vessel_rotterdam_001,2025-01-01T01:00:00Z,14.2,8.1,275,340,Netherlands
+vessel_hamburg_001,2025-01-01T00:00:00Z,18.5,10.3,180,410,Germany
+vessel_hamburg_001,2025-01-01T01:00:00Z,16.1,10.2,185,390,Germany
+vessel_gdansk_001,2025-01-01T00:00:00Z,22.4,11.0,90,500,Poland
+vessel_copenhagen_001,2025-01-01T00:00:00Z,9.2,6.5,45,210,Denmark

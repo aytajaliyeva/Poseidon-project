@@ -1,0 +1,22 @@
+[
+  {
+    "vessel_id": "vessel_rotterdam_001",
+    "readings": {
+      "speed_knots": 14.5,
+      "draft_m": 8.2,
+      "heading_deg": 270.0,
+      "fuel_rate_lph": 350.0
+    },
+    "timestamp": "2026-05-14T14:29:12.913921+00:00"
+  },
+  {
+    "vessel_id": "vessel_rotterdam_001",
+    "readings": {
+      "speed_knots": 14.5,
+      "draft_m": 8.2,
+      "heading_deg": 270.0,
+      "fuel_rate_lph": 350.0
+    },
+    "timestamp": "2026-05-14T14:29:16.489243+00:00"
+  }
+]

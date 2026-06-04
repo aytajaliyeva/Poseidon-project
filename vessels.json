@@ -1,0 +1,42 @@
+[
+  {
+    "id": "vessel_rotterdam_001",
+    "location": "POINT(4.4792 51.9225)",
+    "metadata": {
+      "flag_state": "Netherlands",
+      "home_port": "Rotterdam",
+      "vessel_class": "container",
+      "commissioned_date": "2021-04-12"
+    }
+  },
+  {
+    "id": "vessel_hamburg_001",
+    "location": "POINT(9.9937 53.5511)",
+    "metadata": {
+      "flag_state": "Germany",
+      "home_port": "Hamburg",
+      "vessel_class": "cargo",
+      "commissioned_date": "2020-07-18"
+    }
+  },
+  {
+    "id": "vessel_gdansk_001",
+    "location": "POINT(18.6466 54.3520)",
+    "metadata": {
+      "flag_state": "Poland",
+      "home_port": "Gdansk",
+      "vessel_class": "tanker",
+      "commissioned_date": "2019-03-11"
+    }
+  },
+  {
+    "id": "vessel_copenhagen_001",
+    "location": "POINT(12.5683 55.6761)",
+    "metadata": {
+      "flag_state": "Denmark",
+      "home_port": "Copenhagen",
+      "vessel_class": "ferry",
+      "commissioned_date": "2022-09-01"
+    }
+  }
+]
