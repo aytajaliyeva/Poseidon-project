@@ -1,5 +1,5 @@
 # Project Poseidon
-
+Python application developed to practice programming concepts, data handling, and problem-solving.
 Maritime vessel monitoring platform built with FastAPI, Pandas and Plotly.
 
 ## Features
